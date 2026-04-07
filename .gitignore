@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+venv311/
+projectenv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ML / YOLO outputs
+runs/
+datasets/
+data/
+*.pt
+*.pth
+*.onnx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
